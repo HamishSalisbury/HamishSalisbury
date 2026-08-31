@@ -19,5 +19,5 @@ I am a 3rd-year BE(Hons) student at Victoria University of Wellington, specialis
 
 ## And I'm currently:
 - Building a RAG chatbot
-- Developing TechCompass, a business website
+- Developing TechCompass, a business website (techcompass.co.nz)
 - Studying machine learning and software engineering
