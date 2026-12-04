@@ -15,9 +15,8 @@ Here are some ideas to get you started:
 -->
 # Hi, I'm Hamish Salisbury 👋
 
-I am a 3rd-year BE(Hons) student at Victoria University of Wellington, specialising in AI.
+I am a 4th-year BE(Hons) student at Victoria University of Wellington, specialising in AI.
 
 ## And I'm currently:
 - Building a RAG chatbot
-- Developing TechCompass, a business website (techcompass.co.nz)
-- Studying machine learning and software engineering
+- Studying AI and software engineering
